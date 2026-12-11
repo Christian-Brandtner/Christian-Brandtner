@@ -3,7 +3,7 @@ I very much enjoy the process of embedded engineering, but I also do lots of oth
 
 ### Contact
 - Email: christianbrandtner32@gmail.com
-- www.linkedin.com/in/christian-brandtner-39a0603a7
+- LinkedIn: www.linkedin.com/in/christian-brandtner-39a0603a7
 
 <!-- - Portfolio: NOT UP YET -->
 
