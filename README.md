@@ -1,19 +1,15 @@
 ## Hi, I’m @Christian-Brandtner
-I mostly focus on web development, but I love creating anything. Whether it's art with Blender and Photoshop, editing videos with Resolve, creating music in Cakewalk, designing mods for games, restoring vehicles, or just playing around with CSS, I love to create.
+I very much enjoy the process of embedded engineering, but I also do lots of other work. Art, software, web, video and game design are all fun for me.
 
 ### Contact
 - Email: christianbrandtner32@gmail.com
-<!-- - LinkedIn: NOT UP YET -->
+- www.linkedin.com/in/christian-brandtner-39a0603a7
+
 <!-- - Portfolio: NOT UP YET -->
-<!-- - Discord: NOT UP YET -->
 
 ### Skills
-- **Languages**: HTML, CSS, JavaScript, Python, C#
+- **Languages**: HTML, CSS, JavaScript, Python, C#, C++ / C
 - **Frameworks/Libraries**: React, SASS
-- **Tools**: Photoshop, Blender, DaVinci Resolve, Cakewalk
-
-### Socials
-- [Instagram](https://instagram.com/christianbrandtner_)
-- [YouTube](https://youtube.com/@Lymmit)
+- **Tools**: Photoshop, Affinity, Blender, DaVinci Resolve
 
 
